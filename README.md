@@ -1,4 +1,4 @@
-# Home Assignment – Tagged Linear Algebra Evaluation
+# Take-Home Assignment for an American Financial Services Firm – Tagged Linear Algebra Evaluation
 
 The task is to write a function in **C++** that evaluates a simple linear algebraic formula defined below. Then write a shared library wrapper (**dll/so**) that exports this function.
 
